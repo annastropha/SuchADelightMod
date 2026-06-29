@@ -1,0 +1,44 @@
+{
+  "parent": "suchadelight:placekeg",
+  "criteria": {
+    "darkKeg": {
+      "conditions": {
+        "item": {},
+        "location": {
+          "block": {
+            "blocks": [
+              "suchadelight:keg"
+            ]
+          },
+          "light": {
+            "light": {
+              "max": 2
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:item_used_on_block"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:textures/block/nether_bricks.png",
+    "description": {
+      "translate": "advancements.darkkeg.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "suchadelight:keg"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.darkkeg.title"
+    }
+  },
+  "requirements": [
+    [
+      "darkKeg"
+    ]
+  ]
+}

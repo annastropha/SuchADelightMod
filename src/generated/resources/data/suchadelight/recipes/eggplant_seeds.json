@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "suchadelight:eggplant"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:eggplant_seeds"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "suchadelight:brewing",
+  "cookingtime": 192000,
+  "ingredients": [
+    {
+      "item": "suchadelight:tea_leaves"
+    },
+    {
+      "item": "suchadelight:cinnamon"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:spiced_tea"
+  }
+}

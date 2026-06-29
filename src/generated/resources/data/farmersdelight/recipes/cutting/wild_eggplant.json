@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "suchadelight:wild_eggplant"
+    }
+  ],
+  "result": [
+    {
+      "count": 2,
+      "item": "suchadelight:eggplant_seeds"
+    },
+    {
+      "item": "minecraft:purple_dye"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

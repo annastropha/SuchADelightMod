@@ -1,0 +1,21 @@
+{
+  "type": "suchadelight:brewing",
+  "cookingtime": 23040000,
+  "ingredients": [
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:clay_ball"
+    },
+    {
+      "item": "farmersdelight:rice_panicle"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:century_egg"
+  }
+}

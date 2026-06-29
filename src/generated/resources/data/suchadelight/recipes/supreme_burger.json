@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "farmersdelight:hamburger"
+    },
+    {
+      "item": "farmersdelight:cooked_bacon"
+    },
+    {
+      "item": "suchadelight:pickles"
+    },
+    {
+      "tag": "suchadelight:cheese"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:supreme_burger"
+  }
+}

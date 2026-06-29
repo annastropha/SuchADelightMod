@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "suchadelight:butterscotch_pie_slice"
+    },
+    {
+      "item": "suchadelight:butterscotch_pie_slice"
+    },
+    {
+      "item": "suchadelight:butterscotch_pie_slice"
+    },
+    {
+      "item": "suchadelight:butterscotch_pie_slice"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:butterscotch_pie"
+  }
+}

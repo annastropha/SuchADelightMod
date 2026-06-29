@@ -1,0 +1,304 @@
+{
+  "variants": {
+    "facing=east,open=false,powered=false,state=done": {
+      "model": "suchadelight:block/keg_done",
+      "y": 270
+    },
+    "facing=east,open=false,powered=false,state=empty": {
+      "model": "suchadelight:block/keg_empty",
+      "y": 270
+    },
+    "facing=east,open=false,powered=false,state=work_0": {
+      "model": "suchadelight:block/keg_work_0",
+      "y": 270
+    },
+    "facing=east,open=false,powered=false,state=work_1": {
+      "model": "suchadelight:block/keg_work_1",
+      "y": 270
+    },
+    "facing=east,open=false,powered=false,state=work_2": {
+      "model": "suchadelight:block/keg_work_2",
+      "y": 270
+    },
+    "facing=east,open=false,powered=true,state=done": {
+      "model": "suchadelight:block/keg_done",
+      "y": 270
+    },
+    "facing=east,open=false,powered=true,state=empty": {
+      "model": "suchadelight:block/keg_empty",
+      "y": 270
+    },
+    "facing=east,open=false,powered=true,state=work_0": {
+      "model": "suchadelight:block/keg_work_0",
+      "y": 270
+    },
+    "facing=east,open=false,powered=true,state=work_1": {
+      "model": "suchadelight:block/keg_work_1",
+      "y": 270
+    },
+    "facing=east,open=false,powered=true,state=work_2": {
+      "model": "suchadelight:block/keg_work_2",
+      "y": 270
+    },
+    "facing=east,open=true,powered=false,state=done": {
+      "model": "suchadelight:block/keg_open_done",
+      "y": 270
+    },
+    "facing=east,open=true,powered=false,state=empty": {
+      "model": "suchadelight:block/keg_open_empty",
+      "y": 270
+    },
+    "facing=east,open=true,powered=false,state=work_0": {
+      "model": "suchadelight:block/keg_open_work_0",
+      "y": 270
+    },
+    "facing=east,open=true,powered=false,state=work_1": {
+      "model": "suchadelight:block/keg_open_work_1",
+      "y": 270
+    },
+    "facing=east,open=true,powered=false,state=work_2": {
+      "model": "suchadelight:block/keg_open_work_2",
+      "y": 270
+    },
+    "facing=east,open=true,powered=true,state=done": {
+      "model": "suchadelight:block/keg_open_done",
+      "y": 270
+    },
+    "facing=east,open=true,powered=true,state=empty": {
+      "model": "suchadelight:block/keg_open_empty",
+      "y": 270
+    },
+    "facing=east,open=true,powered=true,state=work_0": {
+      "model": "suchadelight:block/keg_open_work_0",
+      "y": 270
+    },
+    "facing=east,open=true,powered=true,state=work_1": {
+      "model": "suchadelight:block/keg_open_work_1",
+      "y": 270
+    },
+    "facing=east,open=true,powered=true,state=work_2": {
+      "model": "suchadelight:block/keg_open_work_2",
+      "y": 270
+    },
+    "facing=north,open=false,powered=false,state=done": {
+      "model": "suchadelight:block/keg_done",
+      "y": 180
+    },
+    "facing=north,open=false,powered=false,state=empty": {
+      "model": "suchadelight:block/keg_empty",
+      "y": 180
+    },
+    "facing=north,open=false,powered=false,state=work_0": {
+      "model": "suchadelight:block/keg_work_0",
+      "y": 180
+    },
+    "facing=north,open=false,powered=false,state=work_1": {
+      "model": "suchadelight:block/keg_work_1",
+      "y": 180
+    },
+    "facing=north,open=false,powered=false,state=work_2": {
+      "model": "suchadelight:block/keg_work_2",
+      "y": 180
+    },
+    "facing=north,open=false,powered=true,state=done": {
+      "model": "suchadelight:block/keg_done",
+      "y": 180
+    },
+    "facing=north,open=false,powered=true,state=empty": {
+      "model": "suchadelight:block/keg_empty",
+      "y": 180
+    },
+    "facing=north,open=false,powered=true,state=work_0": {
+      "model": "suchadelight:block/keg_work_0",
+      "y": 180
+    },
+    "facing=north,open=false,powered=true,state=work_1": {
+      "model": "suchadelight:block/keg_work_1",
+      "y": 180
+    },
+    "facing=north,open=false,powered=true,state=work_2": {
+      "model": "suchadelight:block/keg_work_2",
+      "y": 180
+    },
+    "facing=north,open=true,powered=false,state=done": {
+      "model": "suchadelight:block/keg_open_done",
+      "y": 180
+    },
+    "facing=north,open=true,powered=false,state=empty": {
+      "model": "suchadelight:block/keg_open_empty",
+      "y": 180
+    },
+    "facing=north,open=true,powered=false,state=work_0": {
+      "model": "suchadelight:block/keg_open_work_0",
+      "y": 180
+    },
+    "facing=north,open=true,powered=false,state=work_1": {
+      "model": "suchadelight:block/keg_open_work_1",
+      "y": 180
+    },
+    "facing=north,open=true,powered=false,state=work_2": {
+      "model": "suchadelight:block/keg_open_work_2",
+      "y": 180
+    },
+    "facing=north,open=true,powered=true,state=done": {
+      "model": "suchadelight:block/keg_open_done",
+      "y": 180
+    },
+    "facing=north,open=true,powered=true,state=empty": {
+      "model": "suchadelight:block/keg_open_empty",
+      "y": 180
+    },
+    "facing=north,open=true,powered=true,state=work_0": {
+      "model": "suchadelight:block/keg_open_work_0",
+      "y": 180
+    },
+    "facing=north,open=true,powered=true,state=work_1": {
+      "model": "suchadelight:block/keg_open_work_1",
+      "y": 180
+    },
+    "facing=north,open=true,powered=true,state=work_2": {
+      "model": "suchadelight:block/keg_open_work_2",
+      "y": 180
+    },
+    "facing=south,open=false,powered=false,state=done": {
+      "model": "suchadelight:block/keg_done"
+    },
+    "facing=south,open=false,powered=false,state=empty": {
+      "model": "suchadelight:block/keg_empty"
+    },
+    "facing=south,open=false,powered=false,state=work_0": {
+      "model": "suchadelight:block/keg_work_0"
+    },
+    "facing=south,open=false,powered=false,state=work_1": {
+      "model": "suchadelight:block/keg_work_1"
+    },
+    "facing=south,open=false,powered=false,state=work_2": {
+      "model": "suchadelight:block/keg_work_2"
+    },
+    "facing=south,open=false,powered=true,state=done": {
+      "model": "suchadelight:block/keg_done"
+    },
+    "facing=south,open=false,powered=true,state=empty": {
+      "model": "suchadelight:block/keg_empty"
+    },
+    "facing=south,open=false,powered=true,state=work_0": {
+      "model": "suchadelight:block/keg_work_0"
+    },
+    "facing=south,open=false,powered=true,state=work_1": {
+      "model": "suchadelight:block/keg_work_1"
+    },
+    "facing=south,open=false,powered=true,state=work_2": {
+      "model": "suchadelight:block/keg_work_2"
+    },
+    "facing=south,open=true,powered=false,state=done": {
+      "model": "suchadelight:block/keg_open_done"
+    },
+    "facing=south,open=true,powered=false,state=empty": {
+      "model": "suchadelight:block/keg_open_empty"
+    },
+    "facing=south,open=true,powered=false,state=work_0": {
+      "model": "suchadelight:block/keg_open_work_0"
+    },
+    "facing=south,open=true,powered=false,state=work_1": {
+      "model": "suchadelight:block/keg_open_work_1"
+    },
+    "facing=south,open=true,powered=false,state=work_2": {
+      "model": "suchadelight:block/keg_open_work_2"
+    },
+    "facing=south,open=true,powered=true,state=done": {
+      "model": "suchadelight:block/keg_open_done"
+    },
+    "facing=south,open=true,powered=true,state=empty": {
+      "model": "suchadelight:block/keg_open_empty"
+    },
+    "facing=south,open=true,powered=true,state=work_0": {
+      "model": "suchadelight:block/keg_open_work_0"
+    },
+    "facing=south,open=true,powered=true,state=work_1": {
+      "model": "suchadelight:block/keg_open_work_1"
+    },
+    "facing=south,open=true,powered=true,state=work_2": {
+      "model": "suchadelight:block/keg_open_work_2"
+    },
+    "facing=west,open=false,powered=false,state=done": {
+      "model": "suchadelight:block/keg_done",
+      "y": 90
+    },
+    "facing=west,open=false,powered=false,state=empty": {
+      "model": "suchadelight:block/keg_empty",
+      "y": 90
+    },
+    "facing=west,open=false,powered=false,state=work_0": {
+      "model": "suchadelight:block/keg_work_0",
+      "y": 90
+    },
+    "facing=west,open=false,powered=false,state=work_1": {
+      "model": "suchadelight:block/keg_work_1",
+      "y": 90
+    },
+    "facing=west,open=false,powered=false,state=work_2": {
+      "model": "suchadelight:block/keg_work_2",
+      "y": 90
+    },
+    "facing=west,open=false,powered=true,state=done": {
+      "model": "suchadelight:block/keg_done",
+      "y": 90
+    },
+    "facing=west,open=false,powered=true,state=empty": {
+      "model": "suchadelight:block/keg_empty",
+      "y": 90
+    },
+    "facing=west,open=false,powered=true,state=work_0": {
+      "model": "suchadelight:block/keg_work_0",
+      "y": 90
+    },
+    "facing=west,open=false,powered=true,state=work_1": {
+      "model": "suchadelight:block/keg_work_1",
+      "y": 90
+    },
+    "facing=west,open=false,powered=true,state=work_2": {
+      "model": "suchadelight:block/keg_work_2",
+      "y": 90
+    },
+    "facing=west,open=true,powered=false,state=done": {
+      "model": "suchadelight:block/keg_open_done",
+      "y": 90
+    },
+    "facing=west,open=true,powered=false,state=empty": {
+      "model": "suchadelight:block/keg_open_empty",
+      "y": 90
+    },
+    "facing=west,open=true,powered=false,state=work_0": {
+      "model": "suchadelight:block/keg_open_work_0",
+      "y": 90
+    },
+    "facing=west,open=true,powered=false,state=work_1": {
+      "model": "suchadelight:block/keg_open_work_1",
+      "y": 90
+    },
+    "facing=west,open=true,powered=false,state=work_2": {
+      "model": "suchadelight:block/keg_open_work_2",
+      "y": 90
+    },
+    "facing=west,open=true,powered=true,state=done": {
+      "model": "suchadelight:block/keg_open_done",
+      "y": 90
+    },
+    "facing=west,open=true,powered=true,state=empty": {
+      "model": "suchadelight:block/keg_open_empty",
+      "y": 90
+    },
+    "facing=west,open=true,powered=true,state=work_0": {
+      "model": "suchadelight:block/keg_open_work_0",
+      "y": 90
+    },
+    "facing=west,open=true,powered=true,state=work_1": {
+      "model": "suchadelight:block/keg_open_work_1",
+      "y": 90
+    },
+    "facing=west,open=true,powered=true,state=work_2": {
+      "model": "suchadelight:block/keg_open_work_2",
+      "y": 90
+    }
+  }
+}

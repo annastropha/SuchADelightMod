@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "suchadelight:block/olives_stage0"
+    },
+    "age=1": {
+      "model": "suchadelight:block/olives_stage1"
+    },
+    "age=2": {
+      "model": "suchadelight:block/olives_stage2"
+    },
+    "age=3": {
+      "model": "suchadelight:block/olives_stage3"
+    },
+    "age=4": {
+      "model": "suchadelight:block/olives_stage4"
+    }
+  }
+}

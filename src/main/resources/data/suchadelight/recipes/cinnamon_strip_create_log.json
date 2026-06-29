@@ -1,0 +1,23 @@
+{
+    "type": "forge:conditional",
+
+    "recipes": [
+        {
+            "conditions": [{
+                "type": "forge:mod_loaded",
+                "modid": "create"
+            }],
+            "recipe": {
+                "type": "create:cutting",
+                "ingredients": [
+                    {"item": "suchadelight:cinnamon_log"}
+                ],
+                "results": [
+                    {"item": "suchadelight:stripped_cinnamon_log", "count": 1},
+                    {"item": "suchadelight:cinnamon", "count": 1, "chance": 0.5}
+                ],
+                "processingTime": 50
+            }
+        }
+    ]
+}

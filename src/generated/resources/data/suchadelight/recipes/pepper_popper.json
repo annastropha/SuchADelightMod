@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "suchadelight:pepper"
+    },
+    {
+      "item": "farmersdelight:bacon"
+    },
+    {
+      "tag": "suchadelight:cheese"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "suchadelight:pepper_popper"
+  }
+}

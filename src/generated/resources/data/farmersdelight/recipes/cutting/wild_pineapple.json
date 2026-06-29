@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "suchadelight:wild_pineapple"
+    }
+  ],
+  "result": [
+    {
+      "item": "suchadelight:pineapple"
+    },
+    {
+      "item": "suchadelight:lava_lily"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

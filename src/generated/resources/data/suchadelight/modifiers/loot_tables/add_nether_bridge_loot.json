@@ -1,0 +1,40 @@
+{
+  "modifiers": [
+    {
+      "type": "pools",
+      "config": {
+        "pools": [
+          {
+            "bonus_rolls": 0.0,
+            "entries": [
+              {
+                "type": "minecraft:item",
+                "functions": [
+                  {
+                    "add": false,
+                    "count": {
+                      "type": "minecraft:uniform",
+                      "max": 10.0,
+                      "min": 5.0
+                    },
+                    "function": "minecraft:set_count"
+                  }
+                ],
+                "name": "suchadelight:olives"
+              }
+            ],
+            "name": "suchadelight:sad_fortress",
+            "rolls": {
+              "type": "minecraft:binomial",
+              "n": 1.0,
+              "p": 0.2
+            }
+          }
+        ],
+        "replace": false
+      }
+    }
+  ],
+  "priority": "normal",
+  "selector": "minecraft:chests/nether_bridge"
+}

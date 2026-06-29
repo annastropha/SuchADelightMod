@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "half=lower,facing=north": {
+      "model": "suchadelight:block/wild_cucumber_lower"
+    },
+    "half=lower,facing=south": {
+      "model": "suchadelight:block/wild_cucumber_lower"
+    },
+    "half=lower,facing=east": {
+      "model": "suchadelight:block/wild_cucumber_lower"
+    },
+    "half=lower,facing=west": {
+      "model": "suchadelight:block/wild_cucumber_lower"
+    },
+    "half=upper,facing=west": {
+      "model": "suchadelight:block/wild_cucumber_upper"
+    },
+    "half=upper,facing=north": {
+      "model": "suchadelight:block/wild_cucumber_upper", "y": 90
+    },
+    "half=upper,facing=east": {
+      "model": "suchadelight:block/wild_cucumber_upper", "y": 180
+    },
+    "half=upper,facing=south": {
+      "model": "suchadelight:block/wild_cucumber_upper", "y": 270
+    }
+  }
+}

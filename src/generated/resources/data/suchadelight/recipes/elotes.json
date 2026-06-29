@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "suchadelight:grilled_corn"
+    },
+    {
+      "item": "suchadelight:mayonnaise"
+    },
+    {
+      "item": "suchadelight:pepper"
+    },
+    {
+      "tag": "suchadelight:cheese"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:elotes"
+  }
+}

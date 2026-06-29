@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:cooked_mutton"
+    },
+    {
+      "item": "suchadelight:tortilla"
+    },
+    {
+      "tag": "suchadelight:cucumber"
+    },
+    {
+      "item": "suchadelight:mayonnaise"
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:gyros"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "item": "suchadelight:pickles"
+    },
+    {
+      "item": "suchadelight:pickles"
+    },
+    {
+      "item": "suchadelight:oil"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 2,
+    "item": "suchadelight:pickle_chips"
+  }
+}

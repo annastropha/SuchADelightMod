@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "suchadelight:corn_kernels"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "s": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:corn"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "s",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "suchadelight:corn_kernels"
+    ]
+  }
+}

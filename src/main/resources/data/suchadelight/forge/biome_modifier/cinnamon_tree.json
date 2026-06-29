@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_jungle",
+  "features": "suchadelight:cinnamon_tree_patch",
+  "step": "vegetal_decoration"
+}

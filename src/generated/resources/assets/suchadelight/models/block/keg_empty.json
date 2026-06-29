@@ -1,0 +1,7 @@
+{
+  "parent": "suchadelight:block/keg",
+  "textures": {
+    "gooptex": "suchadelight:block/keg_goop_empty",
+    "stagetex": "suchadelight:block/keg_side_empty"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:fruits/strawberry"
+    },
+    {
+      "item": "minecraft:melon_slice"
+    },
+    {
+      "item": "suchadelight:corn"
+    },
+    {
+      "tag": "suchadelight:cucumber"
+    },
+    {
+      "item": "farmersdelight:cabbage"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:summer_salad"
+  }
+}

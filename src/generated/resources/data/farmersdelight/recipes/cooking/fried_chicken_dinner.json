@@ -1,0 +1,29 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 400,
+  "experience": 2.0,
+  "ingredients": [
+    {
+      "tag": "forge:raw_chicken"
+    },
+    {
+      "item": "suchadelight:oil"
+    },
+    {
+      "item": "suchadelight:pickles"
+    },
+    {
+      "item": "minecraft:baked_potato"
+    },
+    {
+      "item": "suchadelight:pasta_salad"
+    },
+    {
+      "item": "suchadelight:baked_beans"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "suchadelight:fried_chicken_dinner"
+  }
+}

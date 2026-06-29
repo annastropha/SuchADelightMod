@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "e": {
+      "item": "suchadelight:cinnamon"
+    },
+    "f": {
+      "item": "minecraft:sugar"
+    },
+    "h": {
+      "item": "minecraft:wheat"
+    }
+  },
+  "pattern": [
+    " h ",
+    "fef",
+    " h "
+  ],
+  "result": {
+    "item": "suchadelight:coffee_cake"
+  }
+}

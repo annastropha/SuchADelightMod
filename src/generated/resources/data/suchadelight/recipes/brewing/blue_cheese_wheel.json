@@ -1,0 +1,21 @@
+{
+  "type": "suchadelight:brewing",
+  "cookingtime": 1536000,
+  "ingredients": [
+    {
+      "tag": "forge:milk"
+    },
+    {
+      "tag": "forge:milk"
+    },
+    {
+      "tag": "forge:milk"
+    },
+    {
+      "item": "minecraft:glow_lichen"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:blue_cheese_wheel"
+  }
+}

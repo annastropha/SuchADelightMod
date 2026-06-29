@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "suchadelight:pineapple"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "suchadelight:pepper"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    },
+    {
+      "item": "suchadelight:corn_chips"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:pineapple_salsa"
+  }
+}

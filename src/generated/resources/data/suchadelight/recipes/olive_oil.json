@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 400,
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "item": "suchadelight:olives"
+    },
+    {
+      "item": "suchadelight:olives"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "suchadelight:oil"
+  }
+}

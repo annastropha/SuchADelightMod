@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "suchadelight:pineapple"
+    }
+  ],
+  "result": [
+    {
+      "item": "suchadelight:pineapple_husk"
+    },
+    {
+      "count": 2,
+      "item": "suchadelight:pineapple_slices"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

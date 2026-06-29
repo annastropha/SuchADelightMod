@@ -1,0 +1,21 @@
+{
+  "type": "suchadelight:brewing",
+  "cookingtime": 2304000,
+  "ingredients": [
+    {
+      "item": "suchadelight:mystic_fruit_white"
+    },
+    {
+      "item": "suchadelight:mystic_fruit_white"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:mystic_jam_white"
+  }
+}

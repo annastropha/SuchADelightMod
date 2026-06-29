@@ -1,0 +1,18 @@
+{
+  "type": "suchadelight:brewing",
+  "cookingtime": 192000,
+  "ingredients": [
+    {
+      "tag": "suchadelight:pineapple"
+    },
+    {
+      "item": "minecraft:sugar_cane"
+    },
+    {
+      "tag": "forge:milk"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:pina_colada"
+  }
+}

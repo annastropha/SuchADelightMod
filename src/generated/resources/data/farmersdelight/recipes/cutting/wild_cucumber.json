@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "suchadelight:wild_cucumber"
+    }
+  ],
+  "result": [
+    {
+      "count": 2,
+      "item": "suchadelight:cucumber_seeds"
+    },
+    {
+      "item": "minecraft:yellow_dye"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "item": "suchadelight:beans"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "suchadelight:baked_beans"
+  }
+}

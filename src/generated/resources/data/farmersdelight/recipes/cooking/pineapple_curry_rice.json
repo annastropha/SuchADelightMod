@@ -1,0 +1,32 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "item": "suchadelight:pineapple_husk"
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "farmersdelight:rice"
+    },
+    {
+      "item": "suchadelight:pepper"
+    },
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "item": "suchadelight:cinnamon"
+    },
+    {
+      "tag": "suchadelight:pineapple"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "suchadelight:pineapple_curry_rice"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "minecraft:crimson_forest",
+  "features": "suchadelight:olive_bearer_tree_patch",
+  "step": "vegetal_decoration"
+}

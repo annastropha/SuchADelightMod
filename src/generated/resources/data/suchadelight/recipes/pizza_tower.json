@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "item": "farmersdelight:brown_mushroom_colony"
+    },
+    "c": {
+      "item": "farmersdelight:onion"
+    },
+    "d": {
+      "item": "neapolitan:banana"
+    },
+    "f": {
+      "tag": "suchadelight:salami"
+    },
+    "h": {
+      "item": "suchadelight:pizza"
+    },
+    "i": {
+      "item": "minecraft:iron_bars"
+    }
+  },
+  "pattern": [
+    "ahc",
+    "dhf",
+    "ihi"
+  ],
+  "result": {
+    "item": "suchadelight:pizza_tower"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "farmersdelight:rice"
+    },
+    {
+      "item": "neapolitan:mint_leaves"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    },
+    {
+      "item": "suchadelight:oil"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "suchadelight:tabbouleh"
+  }
+}

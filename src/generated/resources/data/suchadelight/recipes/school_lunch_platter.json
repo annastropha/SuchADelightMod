@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "b": {
+      "item": "neapolitan:chocolate_bar"
+    },
+    "c": {
+      "tag": "forge:milk"
+    },
+    "e": {
+      "item": "suchadelight:pizza"
+    },
+    "f": {
+      "item": "suchadelight:pbnj"
+    },
+    "h": {
+      "item": "minecraft:bowl"
+    },
+    "i": {
+      "item": "minecraft:cookie"
+    }
+  },
+  "pattern": [
+    "cbc",
+    "fef",
+    "ihi"
+  ],
+  "result": {
+    "item": "suchadelight:school_lunch_platter"
+  }
+}

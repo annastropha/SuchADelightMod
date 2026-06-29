@@ -1,0 +1,127 @@
+{
+  "parent": "suchadelight:placekeg",
+  "criteria": {
+    "b": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:black_tea"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "c": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:crimson_tea"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "cr": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:crimson_tea"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "g": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:gilded_tea"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "h": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:honey_tea"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "s": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:salt_tea"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "sp": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:spiced_tea"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "ts": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:tea_of_the_sea"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "suchadelight:textures/block/cinnamon_log.png",
+    "description": {
+      "translate": "advancements.toothless.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "suchadelight:black_tea"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.toothless.title"
+    }
+  },
+  "requirements": [
+    [
+      "b"
+    ],
+    [
+      "c"
+    ],
+    [
+      "g"
+    ],
+    [
+      "h"
+    ],
+    [
+      "s"
+    ],
+    [
+      "sp"
+    ],
+    [
+      "cr"
+    ],
+    [
+      "ts"
+    ]
+  ]
+}

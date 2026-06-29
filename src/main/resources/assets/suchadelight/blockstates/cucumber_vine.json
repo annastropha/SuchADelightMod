@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "age=0,ropelogged=false": {
+      "model": "suchadelight:block/cucumber_stage0"
+    },
+    "age=1,ropelogged=false": {
+      "model": "suchadelight:block/cucumber_stage1"
+    },
+    "age=2,ropelogged=false": {
+      "model": "suchadelight:block/cucumber_stage2"
+    },
+    "age=3,ropelogged=false": {
+      "model": "suchadelight:block/cucumber_stage3"
+    },
+    "age=0,ropelogged=true": {
+      "model": "suchadelight:block/cucumber_climbing_stage0"
+    },
+    "age=1,ropelogged=true": {
+      "model": "suchadelight:block/cucumber_climbing_stage0"
+    },
+    "age=2,ropelogged=true": {
+      "model": "suchadelight:block/cucumber_climbing_stage1"
+    },
+    "age=3,ropelogged=true": {
+      "model": "suchadelight:block/cucumber_climbing_stage2"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "suchadelight:cheese_slice"
+    },
+    {
+      "item": "suchadelight:cheese_slice"
+    },
+    {
+      "item": "suchadelight:cheese_slice"
+    },
+    {
+      "item": "suchadelight:cheese_slice"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:cheese_wheel"
+  }
+}

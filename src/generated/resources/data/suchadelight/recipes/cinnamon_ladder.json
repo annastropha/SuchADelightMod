@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "e": {
+      "item": "suchadelight:cinnamon_planks"
+    },
+    "i": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "i i",
+    "iei",
+    "i i"
+  ],
+  "result": {
+    "count": 4,
+    "item": "suchadelight:cinnamon_ladder"
+  }
+}

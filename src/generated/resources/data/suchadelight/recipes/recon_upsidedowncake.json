@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "suchadelight:upside_down_cake_slice"
+    },
+    {
+      "item": "suchadelight:upside_down_cake_slice"
+    },
+    {
+      "item": "suchadelight:upside_down_cake_slice"
+    },
+    {
+      "item": "suchadelight:upside_down_cake_slice"
+    },
+    {
+      "item": "suchadelight:upside_down_cake_slice"
+    },
+    {
+      "item": "suchadelight:upside_down_cake_slice"
+    },
+    {
+      "item": "suchadelight:upside_down_cake_slice"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:upside_down_cake"
+  }
+}

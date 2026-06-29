@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "suchadelight:recon_buttpie"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "x": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:butterscotch_pie_slice"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "x",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "suchadelight:recon_buttpie"
+    ]
+  }
+}

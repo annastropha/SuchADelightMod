@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:raw_chicken"
+    },
+    {
+      "item": "suchadelight:pepper"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "tag": "suchadelight:pineapple"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:pineapple_chicken_skewer"
+  }
+}

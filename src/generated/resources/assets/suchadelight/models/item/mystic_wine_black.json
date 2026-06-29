@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "suchadelight:item/cooked/mystic_wine_black"
+  }
+}

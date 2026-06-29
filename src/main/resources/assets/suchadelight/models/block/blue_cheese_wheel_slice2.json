@@ -1,0 +1,10 @@
+{
+  "parent": "farmersdelight:block/pie_slice2",
+  "textures": {
+    "particle": "suchadelight:block/blue_cheese_wheel_top",
+    "bottom": "suchadelight:block/blue_cheese_wheel_top",
+    "inner": "suchadelight:block/blue_cheese_wheel_inner",
+    "side": "suchadelight:block/blue_cheese_wheel_side",
+    "top": "suchadelight:block/blue_cheese_wheel_top"
+  }
+}

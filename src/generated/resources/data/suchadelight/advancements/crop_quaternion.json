@@ -1,0 +1,116 @@
+{
+  "parent": "suchadelight:invasive_species",
+  "criteria": {
+    "bean": {
+      "conditions": {
+        "block": "suchadelight:bean_vine"
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "cinn": {
+      "conditions": {
+        "block": "suchadelight:cinnamon_sapling"
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "cor": {
+      "conditions": {
+        "block": "suchadelight:corn"
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "cuc": {
+      "conditions": {
+        "block": "suchadelight:cucumber_baby"
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "eg": {
+      "conditions": {
+        "block": "suchadelight:eggplant"
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "ol": {
+      "conditions": {
+        "block": "suchadelight:olives"
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "pea": {
+      "conditions": {
+        "block": "suchadelight:peanut"
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "pep": {
+      "conditions": {
+        "block": "suchadelight:peppers"
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "pi": {
+      "conditions": {
+        "block": "suchadelight:pineapple"
+      },
+      "trigger": "minecraft:placed_block"
+    },
+    "tea": {
+      "conditions": {
+        "block": "suchadelight:tea_shrub"
+      },
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "suchadelight:textures/block/cinnamon_log.png",
+    "description": {
+      "translate": "advancements.crop_quaternion.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "suchadelight:tea_leaves"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.crop_quaternion.title"
+    }
+  },
+  "requirements": [
+    [
+      "bean"
+    ],
+    [
+      "cinn"
+    ],
+    [
+      "cor"
+    ],
+    [
+      "cuc"
+    ],
+    [
+      "eg"
+    ],
+    [
+      "ol"
+    ],
+    [
+      "pea"
+    ],
+    [
+      "pep"
+    ],
+    [
+      "pi"
+    ],
+    [
+      "tea"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

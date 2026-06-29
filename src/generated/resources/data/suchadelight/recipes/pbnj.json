@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "tag": "forge:berries"
+    },
+    {
+      "tag": "forge:berries"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "suchadelight:peanut_butter"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:pbnj"
+  }
+}

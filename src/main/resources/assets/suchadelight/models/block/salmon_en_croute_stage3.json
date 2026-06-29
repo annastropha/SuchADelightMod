@@ -1,0 +1,65 @@
+{
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
+	"ambientocclusion": false,
+	"textures": {
+		"2": "suchadelight:block/salmon_en_croute",
+		"3": "farmersdelight:block/tray_bottom",
+		"4": "farmersdelight:block/tray_top",
+		"particle": "farmersdelight:block/tray_bottom"
+	},
+	"elements": [
+		{
+			"name": "tray",
+			"from": [1, 0, 1],
+			"to": [15, 2, 15],
+			"faces": {
+				"north": {"uv": [1, 1, 15, 3], "texture": "#3"},
+				"east": {"uv": [1, 1, 15, 3], "texture": "#3"},
+				"south": {"uv": [1, 1, 15, 3], "texture": "#3"},
+				"west": {"uv": [1, 1, 15, 3], "texture": "#3"},
+				"up": {"uv": [1, 1, 15, 15], "texture": "#4"},
+				"down": {"uv": [1, 1, 15, 15], "texture": "#3"}
+			}
+		},
+		{
+			"name": "bottom",
+			"from": [11, 2, 3],
+			"to": [14, 5, 13],
+			"faces": {
+				"north": {"uv": [8.5, 4.5, 10, 6], "rotation": 90, "texture": "#2"},
+				"east": {"uv": [10, 4.5, 15, 6], "texture": "#2"},
+				"south": {"uv": [8.5, 0, 10, 1.5], "rotation": 90, "texture": "#2"},
+				"west": {"uv": [10, 2, 15, 3.5], "texture": "#2"},
+				"up": {"uv": [1, 0, 6, 1.5], "rotation": 90, "texture": "#2"},
+				"down": {"uv": [0, 0, 12, 10], "texture": "#missing"}
+			}
+		},
+		{
+			"name": "mid",
+			"from": [11, 5, 4],
+			"to": [14, 6, 12],
+			"faces": {
+				"north": {"uv": [7.5, 4.5, 8, 6], "rotation": 90, "texture": "#2"},
+				"east": {"uv": [10.5, 4.5, 14.5, 4], "texture": "#2"},
+				"south": {"uv": [2, 0, 2.5, 1.5], "rotation": 90, "texture": "#2"},
+				"west": {"uv": [10.5, 1.5, 14.5, 2], "texture": "#2"},
+				"up": {"uv": [3, 0, 7, 1.5], "rotation": 90, "texture": "#2"},
+				"down": {"uv": [0, 0, 12, 8], "texture": "#missing"}
+			}
+		},
+		{
+			"name": "top",
+			"from": [11, 6, 5],
+			"to": [14, 7, 11],
+			"faces": {
+				"north": {"uv": [2.5, 4.5, 3, 6], "rotation": 90, "texture": "#2"},
+				"east": {"uv": [11, 3.5, 14, 4], "texture": "#2"},
+				"south": {"uv": [1, 0, 1.5, 1.5], "rotation": 90, "texture": "#2"},
+				"west": {"uv": [11, 1, 14, 1.5], "texture": "#2"},
+				"up": {"uv": [3, 0, 6, 1.5], "rotation": 90, "texture": "#2"},
+				"down": {"uv": [0, 0, 0, 0], "texture": "#missing"}
+			}
+		}
+	]
+}

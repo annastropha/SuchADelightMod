@@ -1,0 +1,29 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 400,
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "item": "suchadelight:corn"
+    },
+    {
+      "item": "suchadelight:corn"
+    },
+    {
+      "item": "suchadelight:corn"
+    },
+    {
+      "item": "suchadelight:corn"
+    },
+    {
+      "item": "suchadelight:corn"
+    },
+    {
+      "item": "suchadelight:corn"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "suchadelight:oil"
+  }
+}

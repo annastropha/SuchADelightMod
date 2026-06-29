@@ -1,0 +1,32 @@
+{
+  "parent": "suchadelight:root",
+  "criteria": {
+    "placekeg": {
+      "conditions": {
+        "block": "suchadelight:keg"
+      },
+      "trigger": "minecraft:placed_block"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "suchadelight:textures/block/cinnamon_log.png",
+    "description": {
+      "translate": "advancements.placekeg.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "suchadelight:keg"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.placekeg.title"
+    }
+  },
+  "requirements": [
+    [
+      "placekeg"
+    ]
+  ]
+}

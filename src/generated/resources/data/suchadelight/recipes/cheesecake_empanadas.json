@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "farmersdelight:wheat_dough"
+    },
+    {
+      "tag": "suchadelight:cheese"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "suchadelight:cinnamon"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "item": "suchadelight:peanut"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "suchadelight:cheesecake_empanadas"
+  }
+}

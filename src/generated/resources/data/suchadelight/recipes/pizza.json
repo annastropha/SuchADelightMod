@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "a": {
+      "tag": "suchadelight:pineapple"
+    },
+    "b": {
+      "item": "farmersdelight:bacon"
+    },
+    "c": {
+      "item": "suchadelight:pepper"
+    },
+    "e": {
+      "item": "farmersdelight:tomato_sauce"
+    },
+    "f": {
+      "tag": "suchadelight:cheese"
+    },
+    "i": {
+      "item": "farmersdelight:wheat_dough"
+    }
+  },
+  "pattern": [
+    "abc",
+    "fef",
+    "iii"
+  ],
+  "result": {
+    "item": "suchadelight:pizza"
+  }
+}

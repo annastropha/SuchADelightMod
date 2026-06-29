@@ -1,0 +1,98 @@
+{
+  "parent": "suchadelight:starseeds",
+  "criteria": {
+    "B": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:mystic_fruit_black"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "G": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:mystic_fruit_gold"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "R": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:mystic_fruit_red"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "U": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:mystic_fruit_blue"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "W": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:mystic_fruit_white"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "suchadelight:textures/block/cinnamon_log.png",
+    "description": {
+      "translate": "advancements.prismatic_morning_dew.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "suchadelight:mystic_wine_white"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.prismatic_morning_dew.title"
+    }
+  },
+  "requirements": [
+    [
+      "W"
+    ],
+    [
+      "U"
+    ],
+    [
+      "B"
+    ],
+    [
+      "R"
+    ],
+    [
+      "G"
+    ]
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "suchadelight:item/cooked/pumpkin_bean_soup"
+  }
+}

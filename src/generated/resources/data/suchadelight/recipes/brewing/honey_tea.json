@@ -1,0 +1,15 @@
+{
+  "type": "suchadelight:brewing",
+  "cookingtime": 192000,
+  "ingredients": [
+    {
+      "item": "suchadelight:tea_leaves"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:honey_tea"
+  }
+}

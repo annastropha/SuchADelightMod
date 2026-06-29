@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:milk"
+    },
+    {
+      "item": "suchadelight:granola"
+    },
+    {
+      "item": "suchadelight:granola"
+    },
+    {
+      "tag": "suchadelight:cheese"
+    },
+    {
+      "tag": "suchadelight:cheese"
+    },
+    {
+      "tag": "suchadelight:cheese"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "item": "suchadelight:cheese_balls"
+  }
+}

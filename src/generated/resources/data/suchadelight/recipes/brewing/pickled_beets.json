@@ -1,0 +1,21 @@
+{
+  "type": "suchadelight:brewing",
+  "cookingtime": 576000,
+  "ingredients": [
+    {
+      "item": "minecraft:beetroot"
+    },
+    {
+      "item": "minecraft:beetroot"
+    },
+    {
+      "item": "minecraft:beetroot"
+    },
+    {
+      "item": "minecraft:beetroot"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:pickled_beets"
+  }
+}

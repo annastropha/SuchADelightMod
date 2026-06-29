@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "suchadelight:peanut_sack"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "suchadelight:peanut"
+  }
+}

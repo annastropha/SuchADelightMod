@@ -1,0 +1,76 @@
+{
+  "variants": {
+    "age=0,rot=0": {
+      "model": "suchadelight:block/eggplant_top_stage0"
+    },
+    "age=0,rot=1": {
+      "model": "suchadelight:block/eggplant_top_stage0"
+    },
+    "age=0,rot=2": {
+      "model": "suchadelight:block/eggplant_top_stage0"
+    },
+    "age=0,rot=3": {
+      "model": "suchadelight:block/eggplant_top_stage0"
+    },
+    "age=0,rot=4": {
+      "model": "suchadelight:block/eggplant_top_stage0"
+    },
+    "age=0,rot=5": {
+      "model": "suchadelight:block/eggplant_top_rotted"
+    },
+    "age=1,rot=0": {
+      "model": "suchadelight:block/eggplant_top_stage1"
+    },
+    "age=1,rot=1": {
+      "model": "suchadelight:block/eggplant_top_stage1"
+    },
+    "age=1,rot=2": {
+      "model": "suchadelight:block/eggplant_top_stage1"
+    },
+    "age=1,rot=3": {
+      "model": "suchadelight:block/eggplant_top_stage1"
+    },
+    "age=1,rot=4": {
+      "model": "suchadelight:block/eggplant_top_stage1"
+    },
+    "age=1,rot=5": {
+      "model": "suchadelight:block/eggplant_top_rotted"
+    },
+    "age=2,rot=0": {
+      "model": "suchadelight:block/eggplant_top_stage2"
+    },
+    "age=2,rot=1": {
+      "model": "suchadelight:block/eggplant_top_stage2"
+    },
+    "age=2,rot=2": {
+      "model": "suchadelight:block/eggplant_top_stage2"
+    },
+    "age=2,rot=3": {
+      "model": "suchadelight:block/eggplant_top_stage2"
+    },
+    "age=2,rot=4": {
+      "model": "suchadelight:block/eggplant_top_stage2"
+    },
+    "age=2,rot=5": {
+      "model": "suchadelight:block/eggplant_top_rotted"
+    },
+    "age=3,rot=0": {
+      "model": "suchadelight:block/eggplant_top_stage3"
+    },
+    "age=3,rot=1": {
+      "model": "suchadelight:block/eggplant_top_stage3"
+    },
+    "age=3,rot=2": {
+      "model": "suchadelight:block/eggplant_top_stage3"
+    },
+    "age=3,rot=3": {
+      "model": "suchadelight:block/eggplant_top_stage3"
+    },
+    "age=3,rot=4": {
+      "model": "suchadelight:block/eggplant_top_rotting"
+    },
+    "age=3,rot=5": {
+      "model": "suchadelight:block/eggplant_top_rotted"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "c": {
+      "item": "suchadelight:cinnamon"
+    },
+    "e": {
+      "tag": "forge:milk"
+    },
+    "f": {
+      "tag": "forge:eggs"
+    },
+    "h": {
+      "item": "farmersdelight:pie_crust"
+    },
+    "i": {
+      "item": "minecraft:sugar"
+    }
+  },
+  "pattern": [
+    "ccc",
+    "fef",
+    "ihi"
+  ],
+  "result": {
+    "item": "suchadelight:butterscotch_pie"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "modifiers": [
+    {
+      "type": "pools",
+      "config": {
+        "pools": [
+          {
+            "bonus_rolls": 0.0,
+            "entries": [
+              {
+                "type": "minecraft:item",
+                "functions": [
+                  {
+                    "add": false,
+                    "count": {
+                      "type": "minecraft:uniform",
+                      "max": 10.0,
+                      "min": 5.0
+                    },
+                    "function": "minecraft:set_count"
+                  }
+                ],
+                "name": "suchadelight:beans",
+                "weight": 350
+              },
+              {
+                "type": "minecraft:item",
+                "functions": [
+                  {
+                    "add": false,
+                    "count": {
+                      "type": "minecraft:uniform",
+                      "max": 2.0,
+                      "min": 1.0
+                    },
+                    "function": "minecraft:set_count"
+                  }
+                ],
+                "name": "suchadelight:mystic_seed"
+              }
+            ],
+            "name": "suchadelight:sad_dungeon",
+            "rolls": {
+              "type": "minecraft:binomial",
+              "n": 1.0,
+              "p": 0.3
+            }
+          }
+        ],
+        "replace": false
+      }
+    }
+  ],
+  "priority": "normal",
+  "selector": "minecraft:chests/simple_dungeon"
+}

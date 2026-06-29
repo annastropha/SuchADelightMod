@@ -1,0 +1,15 @@
+{
+  "type": "suchadelight:brewing",
+  "cookingtime": 2304000,
+  "ingredients": [
+    {
+      "item": "suchadelight:mystic_fruit_gold"
+    },
+    {
+      "item": "suchadelight:mystic_fruit_gold"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:mystic_wine_gold"
+  }
+}

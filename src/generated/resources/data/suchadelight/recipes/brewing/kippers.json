@@ -1,0 +1,15 @@
+{
+  "type": "suchadelight:brewing",
+  "cookingtime": 576000,
+  "ingredients": [
+    {
+      "tag": "forge:raw_fishes"
+    },
+    {
+      "tag": "forge:raw_fishes"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:kippers"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "parent": "suchadelight:leaving_the_farm",
+  "criteria": {
+    "olive": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:olives"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "phusk": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:pineapple_husk"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "tleav": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:tea_leaves"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "suchadelight:textures/block/cinnamon_log.png",
+    "description": {
+      "translate": "advancements.invasive_species.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "suchadelight:pineapple"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.invasive_species.title"
+    }
+  },
+  "requirements": [
+    [
+      "olive"
+    ],
+    [
+      "tleav"
+    ],
+    [
+      "phusk"
+    ]
+  ]
+}

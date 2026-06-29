@@ -1,0 +1,35 @@
+{
+  "modifiers": [
+    {
+      "type": "pools",
+      "config": {
+        "pools": [
+          {
+            "bonus_rolls": 0.0,
+            "entries": [
+              {
+                "type": "minecraft:item",
+                "name": "suchadelight:mystic_seed"
+              }
+            ],
+            "name": "suchadelight:ancient_seeds",
+            "rolls": {
+              "type": "minecraft:binomial",
+              "n": 2.0,
+              "p": 0.5
+            }
+          }
+        ],
+        "replace": false
+      }
+    }
+  ],
+  "priority": "normal",
+  "selector": {
+    "type": "names",
+    "config": [
+      "minecraft:chests/ancient_city",
+      "minecraft:chests/ancient_city_ice_box"
+    ]
+  }
+}

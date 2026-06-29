@@ -1,0 +1,128 @@
+{
+  "parent": "suchadelight:nut",
+  "criteria": {
+    "bean": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:beans"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "cinn": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:cinnamon_sapling"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "corn": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:corn_kernels"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "cuke": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:cucumber_seeds"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "egpl": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:eggplant_seeds"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "peen": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:peanut"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "pepp": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:pepper_seeds"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "suchadelight:textures/block/cinnamon_log.png",
+    "description": {
+      "translate": "advancements.leaving_the_farm.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "suchadelight:eggplant"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.leaving_the_farm.title"
+    }
+  },
+  "requirements": [
+    [
+      "corn"
+    ],
+    [
+      "cuke"
+    ],
+    [
+      "egpl"
+    ],
+    [
+      "bean"
+    ],
+    [
+      "peen"
+    ],
+    [
+      "pepp"
+    ],
+    [
+      "cinn"
+    ]
+  ]
+}

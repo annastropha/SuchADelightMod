@@ -1,0 +1,19 @@
+// 1.19.2	2023-03-26T04:32:45.671008138	Tags for minecraft:block
+3c6e3f54ac7da08b953a4263272666aeff981656 data/farmersdelight/tags/blocks/wild_crops.json
+ce4b9a7d7641f3c5f7c1b92c1bb03ce69ce52e36 data/minecraft/tags/blocks/climbable.json
+bff7917435349a8e7a566323d74f35770616bb9c data/minecraft/tags/blocks/crops.json
+434eb2f2b2cda9764627ee7f5d27661c0833476f data/minecraft/tags/blocks/leaves.json
+79ca5f03744e82a00261c098ac57e4479e2b5790 data/minecraft/tags/blocks/logs.json
+d46dd4db35aa62762d24710e7cab35efe42e601a data/minecraft/tags/blocks/mineable/axe.json
+cde098fa7e64c35cf6bd863b7a3fcea010296b70 data/minecraft/tags/blocks/mineable/hoe.json
+5e5a8e6f981fe32880286922c507519775e89980 data/minecraft/tags/blocks/planks.json
+0b7ce650fcc1b1538d98e35c28e8953aad2352b1 data/minecraft/tags/blocks/saplings.json
+80e8a2eb382dce18fbbe7935ab486742f617049a data/minecraft/tags/blocks/small_flowers.json
+571646cbe19f5286e13f54ad69821b16e286c071 data/minecraft/tags/blocks/tall_flowers.json
+17cd0e082cd8404a919fa0ee51c77b6a7515d88f data/minecraft/tags/blocks/wooden_buttons.json
+cfc59f9752599f613974fb1bbc07ce5f6642abb6 data/minecraft/tags/blocks/wooden_doors.json
+f31c2d50df3737fb792c05c94601ce776cbabad0 data/minecraft/tags/blocks/wooden_pressure_plates.json
+f7934cc902c5ad7a7db8de2d58088b8253b2de5b data/minecraft/tags/blocks/wooden_trapdoors.json
+c2ea7a15814012befa08e0e79bdfe3280455ec03 data/quark/tags/blocks/ladders.json
+bf724fd7c5e66d652464f165e85c837954e69986 data/suchadelight/tags/blocks/mineable_with_hovel.json
+0e5f6fafb6cdccff894204ce7174b60401ab792d data/suchadelight/tags/blocks/pineapple_soil.json

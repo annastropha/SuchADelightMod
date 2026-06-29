@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "b": [
+      {
+        "item": "minecraft:honeycomb"
+      },
+      {
+        "item": "suchadelight:oil"
+      }
+    ],
+    "e": {
+      "item": "minecraft:water_bucket"
+    },
+    "i": [
+      {
+        "item": "minecraft:stripped_oak_log"
+      },
+      {
+        "item": "minecraft:stripped_dark_oak_log"
+      }
+    ]
+  },
+  "pattern": [
+    "ibi",
+    "iei",
+    "iii"
+  ],
+  "result": {
+    "item": "suchadelight:keg"
+  }
+}

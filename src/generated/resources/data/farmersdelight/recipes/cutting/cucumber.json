@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "suchadelight:cucumber"
+    }
+  ],
+  "result": [
+    {
+      "count": 2,
+      "item": "suchadelight:chopped_cucumber"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

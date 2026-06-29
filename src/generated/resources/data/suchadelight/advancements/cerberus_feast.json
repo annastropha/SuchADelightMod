@@ -1,0 +1,725 @@
+{
+  "parent": "suchadelight:good_bean",
+  "criteria": {
+    "0h": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:pizza_slice"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "4h": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:corn_chowder"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "5h": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:minestrone_soup"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "9h": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:pumpkin_bean_soup"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "ah": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:beef_taco"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "bh": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:pbnj"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "ch": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:hot_dog"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "dh": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:eggplant_burger"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "eh": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:supreme_burger"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "fh": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:elotes"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "gh": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:fajitas"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "h0": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:tea_sandwiches"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "h1": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:hummus"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "h2": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:moussaka"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "h3": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:pasta_salad"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "h4": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:summer_salad"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "h5": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:cheesecake_empanadas"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "h6": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:chickpea_cakes"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "h7": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:french_toast"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "h8": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:cheese_balls"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "h9": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:autumn_rolls"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "ha": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:eggplant_bolognese"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hb": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:quiche"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hc": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:olive_tapenade"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hd": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:pepper_steak"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "he": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:century_egg"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hf": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:tabbouleh"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hg": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:three_bean_soup"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hh": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:coffee_cake"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hi": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:enchilada"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hj": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:cinnamon_roll"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hk": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:pizza_tower_take"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hl": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:school_lunch"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hm": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:egg_salad"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hn": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:fruit_tart"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "ho": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:stuffed_peppers"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hp": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:eggplant_lasagna"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hq": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:kimchi"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hr": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:chili"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hs": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:eggplant_parmesan"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "ht": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:corn_pudding"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hu": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:pineapple_curry_rice_serving"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hv": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:sloppy_joe"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hw": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:pickled_corn"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hx": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:salmon_en_croute_plate"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hy": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:falafel"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "hz": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:fried_chicken_dinner_plate"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "qh": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:pepper_popper"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "rh": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:pickle_chips"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "sh": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:cornbread"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "vh": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:muffuletta"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "wh": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:pineapple_chicken_skewer"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "xh": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:gyros"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    },
+    "zh": {
+      "conditions": {
+        "item": {
+          "items": [
+            "suchadelight:fish_taco"
+          ]
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "suchadelight:textures/block/cinnamon_log.png",
+    "description": {
+      "translate": "advancements.cerberus_feast.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "suchadelight:fried_chicken_dinner_plate"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.cerberus_feast.title"
+    }
+  },
+  "requirements": [
+    [
+      "hq"
+    ],
+    [
+      "hw"
+    ],
+    [
+      "he"
+    ],
+    [
+      "hr"
+    ],
+    [
+      "ht"
+    ],
+    [
+      "ha"
+    ],
+    [
+      "hs"
+    ],
+    [
+      "hd"
+    ],
+    [
+      "hf"
+    ],
+    [
+      "hg"
+    ],
+    [
+      "hz"
+    ],
+    [
+      "hx"
+    ],
+    [
+      "hc"
+    ],
+    [
+      "hv"
+    ],
+    [
+      "hb"
+    ],
+    [
+      "hy"
+    ],
+    [
+      "hu"
+    ],
+    [
+      "hi"
+    ],
+    [
+      "ho"
+    ],
+    [
+      "hp"
+    ],
+    [
+      "hl"
+    ],
+    [
+      "hk"
+    ],
+    [
+      "hj"
+    ],
+    [
+      "hh"
+    ],
+    [
+      "hn"
+    ],
+    [
+      "hm"
+    ],
+    [
+      "h1"
+    ],
+    [
+      "h2"
+    ],
+    [
+      "h3"
+    ],
+    [
+      "h4"
+    ],
+    [
+      "h5"
+    ],
+    [
+      "h6"
+    ],
+    [
+      "h7"
+    ],
+    [
+      "h8"
+    ],
+    [
+      "h9"
+    ],
+    [
+      "h0"
+    ],
+    [
+      "ah"
+    ],
+    [
+      "sh"
+    ],
+    [
+      "dh"
+    ],
+    [
+      "fh"
+    ],
+    [
+      "gh"
+    ],
+    [
+      "zh"
+    ],
+    [
+      "xh"
+    ],
+    [
+      "ch"
+    ],
+    [
+      "vh"
+    ],
+    [
+      "bh"
+    ],
+    [
+      "qh"
+    ],
+    [
+      "wh"
+    ],
+    [
+      "eh"
+    ],
+    [
+      "rh"
+    ],
+    [
+      "0h"
+    ],
+    [
+      "4h"
+    ],
+    [
+      "5h"
+    ],
+    [
+      "9h"
+    ]
+  ]
+}

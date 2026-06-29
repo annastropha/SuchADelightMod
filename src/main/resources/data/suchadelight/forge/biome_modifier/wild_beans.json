@@ -1,0 +1,7 @@
+{
+  "type": "farmersdelight:add_features_by_filter",
+  "allowed_biomes": "#forge:is_dense/overworld",
+  "denied_biomes": ["minecraft:old_growth_birch_forest","minecraft:old_growth_spruce_taiga"],
+  "features": "suchadelight:patch_bean_vine",
+  "step": "vegetal_decoration"
+}

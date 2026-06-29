@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "b": {
+      "item": "farmersdelight:tomato_sauce"
+    },
+    "f": {
+      "item": "suchadelight:eggplant"
+    },
+    "h": {
+      "item": "minecraft:bowl"
+    },
+    "i": {
+      "item": "farmersdelight:raw_pasta"
+    }
+  },
+  "pattern": [
+    "ibi",
+    "fff",
+    "ihi"
+  ],
+  "result": {
+    "item": "suchadelight:eggplant_lasagna"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "parent": "suchadelight:crop_quaternion",
+  "criteria": {
+    "W": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:mystic_seed"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "suchadelight:textures/block/cinnamon_log.png",
+    "description": {
+      "translate": "advancements.starseeds.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "suchadelight:mystic_seed"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.starseeds.title"
+    }
+  },
+  "requirements": [
+    [
+      "W"
+    ]
+  ]
+}

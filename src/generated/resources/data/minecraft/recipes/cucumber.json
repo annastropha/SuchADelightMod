@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "suchadelight:cucumber_crate"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "suchadelight:cucumber"
+  }
+}

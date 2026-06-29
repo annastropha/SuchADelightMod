@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "item": "farmersdelight:cooked_bacon"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "suchadelight:pickles"
+    },
+    {
+      "item": "suchadelight:sauerkraut"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:hot_dog"
+  }
+}

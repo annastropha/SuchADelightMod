@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "suchadelight:salsa"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "x": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:pepper"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "x",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "suchadelight:salsa"
+    ]
+  }
+}

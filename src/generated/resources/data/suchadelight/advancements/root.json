@@ -1,0 +1,53 @@
+{
+  "criteria": {
+    "root": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:keg",
+              "suchadelight:cinnamon",
+              "suchadelight:beans",
+              "suchadelight:corn_kernels",
+              "suchadelight:corn",
+              "suchadelight:cucumber_seeds",
+              "suchadelight:cucumber",
+              "suchadelight:eggplant_seeds",
+              "suchadelight:eggplant",
+              "suchadelight:olives",
+              "suchadelight:peanut",
+              "suchadelight:pepper",
+              "suchadelight:pepper_seeds",
+              "suchadelight:pineapple_husk",
+              "suchadelight:pineapple",
+              "suchadelight:tea_leaves",
+              "suchadelight:cinnamon_sapling"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "suchadelight:textures/block/cinnamon_log.png",
+    "description": {
+      "translate": "advancements.root.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "suchadelight:eggplant_seeds"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "root"
+    ]
+  ]
+}

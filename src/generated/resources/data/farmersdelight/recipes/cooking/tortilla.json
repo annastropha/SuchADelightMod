@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "item": "suchadelight:corn"
+    },
+    {
+      "item": "suchadelight:corn"
+    },
+    {
+      "item": "suchadelight:corn"
+    },
+    {
+      "item": "suchadelight:oil"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 8,
+    "item": "suchadelight:tortilla"
+  }
+}

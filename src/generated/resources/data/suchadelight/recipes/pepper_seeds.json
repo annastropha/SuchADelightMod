@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "suchadelight:pepper"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:pepper_seeds"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "g": {
+      "item": "suchadelight:cinnamon"
+    },
+    "h": {
+      "item": "minecraft:wheat"
+    },
+    "i": {
+      "item": "minecraft:sugar"
+    }
+  },
+  "pattern": [
+    "ihg",
+    "hgh",
+    "ghi"
+  ],
+  "result": {
+    "count": 4,
+    "item": "suchadelight:cinnamon_roll"
+  }
+}

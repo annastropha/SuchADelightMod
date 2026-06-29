@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "suchadelight:upside_down_cake"
+    }
+  ],
+  "result": [
+    {
+      "count": 7,
+      "item": "suchadelight:upside_down_cake_slice"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

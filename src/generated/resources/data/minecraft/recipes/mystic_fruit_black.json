@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "suchadelight:mystic_fruit_cask_black"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "suchadelight:mystic_fruit_black"
+  }
+}

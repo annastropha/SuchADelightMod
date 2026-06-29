@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:cooked_fishes"
+    },
+    {
+      "item": "suchadelight:pepper"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    },
+    {
+      "item": "suchadelight:oil"
+    },
+    {
+      "tag": "suchadelight:cheese"
+    },
+    {
+      "item": "suchadelight:tortilla"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:fish_taco"
+  }
+}

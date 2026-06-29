@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "suchadelight:item/cooked/blue_cheese_wheel"
+  }
+}

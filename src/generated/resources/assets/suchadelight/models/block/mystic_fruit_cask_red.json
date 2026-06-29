@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "suchadelight:block/cask_bottom",
+    "side": "suchadelight:block/cask_side",
+    "top": "suchadelight:block/cask_mystic_red_top"
+  }
+}

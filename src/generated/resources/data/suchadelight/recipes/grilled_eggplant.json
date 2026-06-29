@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "suchadelight:eggplant"
+  },
+  "result": "suchadelight:grilled_eggplant"
+}

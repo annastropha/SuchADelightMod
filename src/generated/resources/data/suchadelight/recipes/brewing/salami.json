@@ -1,0 +1,29 @@
+{
+  "type": "suchadelight:brewing",
+  "cookingtime": 576000,
+  "ingredients": [
+    {
+      "item": "minecraft:porkchop"
+    },
+    {
+      "item": "minecraft:beef"
+    },
+    [
+      {
+        "item": "minecraft:beef"
+      },
+      {
+        "item": "minecraft:porkchop"
+      },
+      {
+        "item": "minecraft:mutton"
+      }
+    ],
+    {
+      "item": "suchadelight:pepper"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:salami"
+  }
+}

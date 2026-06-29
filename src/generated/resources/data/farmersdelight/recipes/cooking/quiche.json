@@ -1,0 +1,32 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "item": "farmersdelight:wheat_dough"
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "tag": "suchadelight:cheese"
+    },
+    {
+      "item": "suchadelight:olives"
+    },
+    {
+      "tag": "forge:mushrooms"
+    },
+    {
+      "item": "farmersdelight:bacon"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "suchadelight:quiche"
+  }
+}

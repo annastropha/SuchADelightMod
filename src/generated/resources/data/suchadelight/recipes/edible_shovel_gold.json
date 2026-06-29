@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": {
+      "item": "minecraft:bone"
+    },
+    "M": {
+      "item": "suchadelight:mystic_fruit_gold"
+    },
+    "S": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    " SM",
+    " BS",
+    "B  "
+  ],
+  "result": {
+    "item": "suchadelight:edible_shovel_gold"
+  }
+}

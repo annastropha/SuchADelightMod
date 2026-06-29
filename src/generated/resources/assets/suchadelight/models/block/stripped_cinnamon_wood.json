@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "suchadelight:block/stripped_cinnamon_log",
+    "side": "suchadelight:block/stripped_cinnamon_log"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "c": {
+      "item": "minecraft:wheat"
+    },
+    "e": {
+      "tag": "forge:eggs"
+    },
+    "f": {
+      "item": "minecraft:sugar"
+    },
+    "h": {
+      "tag": "forge:milk"
+    },
+    "i": {
+      "tag": "suchadelight:pineapple"
+    }
+  },
+  "pattern": [
+    "ccc",
+    "fef",
+    "ihi"
+  ],
+  "result": {
+    "item": "suchadelight:upside_down_cake"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "suchadelight:pepper"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "tag": "forge:seeds"
+    },
+    {
+      "item": "suchadelight:oil"
+    },
+    {
+      "item": "suchadelight:beans"
+    },
+    {
+      "item": "suchadelight:corn_chips"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:hummus"
+  }
+}

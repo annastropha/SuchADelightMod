@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "suchadelight:block/cinnamon_ladder",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "suchadelight:block/cinnamon_ladder"
+    },
+    "facing=south": {
+      "model": "suchadelight:block/cinnamon_ladder",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "suchadelight:block/cinnamon_ladder",
+      "y": 270
+    }
+  }
+}

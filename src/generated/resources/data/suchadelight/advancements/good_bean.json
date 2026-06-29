@@ -1,0 +1,203 @@
+{
+  "parent": "suchadelight:placekeg",
+  "criteria": {
+    "bake": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:baked_beans"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "chic": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:chickpea_cakes"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "chil": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:chili"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "coff": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:coffee"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ench": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:enchiladas"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "fala": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:falafel"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "fcdb": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:fried_chicken_dinner"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "humm": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:hummus"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "mine": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:minestrone_soup"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "natt": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:natto"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "pump": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:pumpkin_bean_soup"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "thbs": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:three_bean_soup"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "suchadelight:textures/block/cinnamon_log.png",
+    "description": {
+      "translate": "advancements.good_bean.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "suchadelight:beans_sack"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.good_bean.title"
+    }
+  },
+  "requirements": [
+    [
+      "bake"
+    ],
+    [
+      "chic"
+    ],
+    [
+      "chil"
+    ],
+    [
+      "coff"
+    ],
+    [
+      "ench"
+    ],
+    [
+      "fala"
+    ],
+    [
+      "fcdb"
+    ],
+    [
+      "humm"
+    ],
+    [
+      "mine"
+    ],
+    [
+      "natt"
+    ],
+    [
+      "pump"
+    ],
+    [
+      "thbs"
+    ]
+  ]
+}

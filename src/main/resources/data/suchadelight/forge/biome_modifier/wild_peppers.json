@@ -1,0 +1,7 @@
+{
+  "type": "farmersdelight:add_features_by_filter",
+  "allowed_biomes": "#minecraft:is_taiga",
+  "denied_biomes": [],
+  "features": "suchadelight:patch_wild_peppers",
+  "step": "vegetal_decoration"
+}

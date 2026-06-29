@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "suchadelight:pineapple"
+    },
+    {
+      "item": "neapolitan:ice_cubes"
+    },
+    {
+      "item": "suchadelight:granola"
+    },
+    {
+      "item": "suchadelight:cinnamon"
+    },
+    {
+      "tag": "forge:fruits/strawberry"
+    },
+    {
+      "item": "minecraft:sweet_berries"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:smoothie_bowl"
+  }
+}

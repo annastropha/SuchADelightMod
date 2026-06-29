@@ -1,0 +1,12 @@
+{
+  "type": "suchadelight:brewing",
+  "cookingtime": 192000,
+  "ingredients": [
+    {
+      "item": "suchadelight:tea_leaves"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:black_tea"
+  }
+}

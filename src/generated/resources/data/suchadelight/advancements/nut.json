@@ -1,0 +1,38 @@
+{
+  "parent": "suchadelight:root",
+  "criteria": {
+    "getnut": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "suchadelight:peanut"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "suchadelight:textures/block/cinnamon_log.png",
+    "description": {
+      "translate": "advancements.nut.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "suchadelight:peanut"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.nut.title"
+    }
+  },
+  "requirements": [
+    [
+      "getnut"
+    ]
+  ]
+}

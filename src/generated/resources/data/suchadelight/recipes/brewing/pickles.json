@@ -1,0 +1,18 @@
+{
+  "type": "suchadelight:brewing",
+  "cookingtime": 576000,
+  "ingredients": [
+    {
+      "item": "suchadelight:chopped_cucumber"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "forge:seeds"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:pickles"
+  }
+}

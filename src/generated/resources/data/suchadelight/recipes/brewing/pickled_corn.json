@@ -1,0 +1,21 @@
+{
+  "type": "suchadelight:brewing",
+  "cookingtime": 576000,
+  "ingredients": [
+    {
+      "item": "suchadelight:corn_kernels"
+    },
+    {
+      "item": "suchadelight:corn_kernels"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "suchadelight:pepper_seeds"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:pickled_corn"
+  }
+}

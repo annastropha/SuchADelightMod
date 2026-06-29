@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "item": "suchadelight:olives"
+    },
+    {
+      "item": "suchadelight:oil"
+    },
+    {
+      "item": "farmersdelight:cooked_bacon"
+    },
+    {
+      "item": "minecraft:porkchop"
+    },
+    {
+      "tag": "suchadelight:salami"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:muffuletta"
+  }
+}

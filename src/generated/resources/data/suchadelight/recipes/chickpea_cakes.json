@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "suchadelight:beans"
+    },
+    {
+      "item": "suchadelight:peanut"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "tag": "forge:milk"
+    },
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "item": "suchadelight:oil"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "suchadelight:chickpea_cakes"
+  }
+}

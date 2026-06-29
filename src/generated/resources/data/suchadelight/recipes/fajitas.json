@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:cooked_beef"
+    },
+    {
+      "item": "suchadelight:pepper"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    },
+    {
+      "tag": "forge:mushrooms"
+    },
+    {
+      "item": "suchadelight:tortilla"
+    }
+  ],
+  "result": {
+    "item": "suchadelight:fajitas"
+  }
+}
